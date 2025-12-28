@@ -1,0 +1,7 @@
+{
+  "name": "Eternal Muse - A Digital Love Letter",
+  "description": "A sophisticated, high-end interactive application designed for heartfelt confessions. Features a celestial aesthetic, hidden surprises, and AI-generated poetry.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
